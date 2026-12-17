@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.git/
+.gitignore
+data/
+docs/screenshots/
+tests/
+scripts/
+*.db
+*.db-*
+.env*
+!.env.production.example
